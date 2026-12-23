@@ -1,0 +1,6 @@
+{
+  "name": "uptime-town",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "test": "node --test tests/simulation.test.js" }
+}
